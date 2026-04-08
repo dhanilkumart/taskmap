@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --radius-card: 1.25rem;
+  --radius-pill: 9999px;
+}
+
+:root {
+  --bg: #f5f5f5;
+  --surface: #ffffff;
+  --surface-muted: #f3f4f6;
+  --text: #0a0a0a;
+  --muted: #737373;
+  --border: #e8e8e8;
+  --pill-active-bg: #0a0a0a;
+  --pill-active-fg: #ffffff;
+  --sidebar-bg: #ececec;
+  --shadow-card: 0 4px 24px rgba(15, 23, 42, 0.06);
+}
+
+.dark {
+  --bg: #121212;
+  --surface: #1e1e1e;
+  --surface-muted: #2a2a2a;
+  --text: #ececec;
+  --muted: #a3a3a3;
+  --border: #333333;
+  --pill-active-bg: #f5f5f5;
+  --pill-active-fg: #0a0a0a;
+  --sidebar-bg: #181818;
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.45);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
